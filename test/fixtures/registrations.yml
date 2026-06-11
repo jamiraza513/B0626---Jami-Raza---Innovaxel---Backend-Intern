@@ -1,0 +1,11 @@
+alice_registration:
+  event: conference
+  user_name: Alice
+  registered_at: <%= 1.day.ago %>
+  status: active
+
+bob_registration:
+  event: workshop
+  user_name: Bob
+  registered_at: <%= 2.days.ago %>
+  status: active
